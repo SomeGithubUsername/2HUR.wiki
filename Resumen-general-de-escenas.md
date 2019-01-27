@@ -32,6 +32,10 @@ Hereda de Entity. Base de los disparos: balas y laseres.
 # Bullet 
 Hereda de Shoot. Un proyectil que sigue una trayectoria.  
 
+## Variables 
+* `aceleration`: Aceleración vectorial 
+* `velocity`: Velocidad vectorial
+
 ## Funciones 
 * `convert_to_item()`
 
