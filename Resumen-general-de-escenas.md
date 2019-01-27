@@ -26,11 +26,17 @@ Hereda de Entity. Base de los disparos: balas y laseres.
 * `angular_velocity`: Velocidad de giro.
 * `life_time`
 
+## Nodos
+* LifeTimer
+
 # Bullet 
 Hereda de Shoot. Un proyectil que sigue una trayectoria.  
 
 ## Funciones 
 * `convert_to_item()`
+
+## Nodos
+* VisibilityNotifier2D
 
 # Laser
 Hereda de Shoot. Recta o curva entre dos puntos que puede ser fijo o movil.
